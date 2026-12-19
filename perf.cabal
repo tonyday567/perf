@@ -60,7 +60,7 @@ library
     formatn >=0.2.1 && <0.4,
     mtl >=2.2.2 && <2.4,
     numhask-space >=0.10 && <0.14,
-    optics-core >=0.4.1 && <0.5,
+    optics-core >=0.4.1 && <0.6,
     optparse-applicative >=0.17 && <0.20,
     prettyprinter >=1.7.1 && <1.8,
     text >=1.2 && <2.2,
@@ -87,7 +87,7 @@ executable perf-explore
   hs-source-dirs: app
   build-depends:
     base >=4.14 && <5,
-    optics-core >=0.4.1 && <0.5,
+    optics-core >=0.4.1 && <0.6,
     optparse-applicative >=0.17 && <0.20,
     perf,
 
